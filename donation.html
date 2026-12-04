@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Donate</title>
+    <link rel="stylesheet" href="donation.css">
+</head>
+
+<body>
+
+    <div class="donation-page">
+
+        <div class="intro">
+            <h1>Make a Donation</h1>
+            <p>Your contribution will help to provide food to the people in need.</p>
+        </div>
+
+        <div class="donation-box">
+
+            <h2>Donation Amount</h2>
+
+            <div class="amount-control">
+                <button onclick="decreaseAmount()">−</button>
+
+                <input
+                    type="number"
+                    id="amount"
+                    value="10"
+                    min="0"
+                    oninput="checkAmount()"
+                >
+
+                <button onclick="increaseAmount()">+</button>
+            </div>
+
+            <p class="minimum">Minimum donation: Rs. 10</p>
+
+            <h2>Your Information</h2>
+
+            <input type="text" id="name" placeholder="Full Name">
+
+            <input type="email" id="email" placeholder="Email Address">
+
+            <h2>Payment Method</h2>
+
+            <div class="payment-methods">
+
+                <label>
+                    <input type="radio" name="payment" value="eSewa">
+                    eSewa
+                </label>
+
+                <label>
+                    <input type="radio" name="payment" value="Khalti">
+                    Khalti
+                </label>
+
+                <label>
+                    <input type="radio" name="payment" value="Card">
+                    Debit / Credit Card
+                </label>
+
+            </div>
+
+            <button class="donate-btn" onclick="donate()">
+                Donate Now
+            </button>
+
+            <p id="message"></p>
+
+        </div>
+
+    </div>
+
+    <script src="donation.js"></script>
+
+</body>
+</html>
